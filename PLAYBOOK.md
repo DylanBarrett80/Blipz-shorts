@@ -40,20 +40,32 @@ export KOKORO_DIR=/home/claude/kokoro-en-v0_19 BLIPZ_WORK=/home/claude/blipz-wor
 4. Build: `python3 make_video.py <name> /home/claude/blipz-shorts/videos/<YYYY-MM-DD>_<name>.mp4` (~10–15 min each).
 5. Check 8–12 frames spread through the finished video (ffmpeg `-ss` before `-i`) before uploading.
 
+## Study every previous Short FIRST (every run, before writing anything)
+Use the Windsor YouTube connector (account 186857), `get_data`, `date_preset` "last_30dT" (the plan only allows 30 days):
+- Per video: `video`, `video_title`, `published_at`, `views`, `engaged_views`, `average_view_duration`,
+  `average_view_percentage`, `likes`, `comments`, `shares`, `subscribers_gained`, `video_length`.
+- For the best and worst videos, also pull audience retention (`elapsed_video_time_ratio`, `audience_watch_ratio`,
+  `relative_retention_performance`, filter `video eq <id>`) to see where viewers drop off.
+- Compare every video against each other: which hooks, lengths, settings, creatures, twists and endings had the highest
+  average % watched, engaged views, subscribers gained and comments. Write 3–5 bullet "lessons" in `stories/LESSONS.md`
+  (append a dated section) and apply them to the new stories: keep what worked, fix what lost viewers
+  (e.g. if people leave at 0:05, make the hook faster; if short ones retain better, go shorter).
+- Also read `stories/LOG.md` and every story file so nothing repeats.
+
 ## Uploading (Windsor.ai YouTube connector, account id 186857)
 1. Commit the 3 mp4s to `videos/` and push to `main` (each well under 100 MB).
 2. Public file URL: `https://raw.githubusercontent.com/DylanBarrett80/Blipz-shorts/main/videos/<file>.mp4`
    (check it with `curl -sI` → HTTP 200 before uploading).
 3. Upload each with the Windsor `upload_video` action:
    - `privacy_status`: **"private"** (always — the owner publishes himself)
-   - `made_for_kids`: **false** (required by the API; the owner can change the audience in YouTube Studio before publishing)
-   - `title`: "In this town, ..." hook ending with "…", max ~60 characters
-   - `description`: 1–2 sentence teaser that doesn't spoil the twist + the ending question + `#shorts #inthistown #animation #story`
-   - `tags`: ["shorts", "in this town", "animation", "story", "cartoon"] + 2–3 story words
+   - `made_for_kids`: **false** (the upload tool requires an answer; the owner confirmed "not made for kids" is fine)
+   - The AI / altered-content setting can't be set by the tool; it stays "No", which the owner wants.
+   - `title`: "In this town, ..." hook ending with "…", max ~60 characters. **No hashtags in the title.**
+   - `description`: 1–2 sentence teaser that doesn't spoil the twist, a blank line, the ending question + "Comment below! 👇",
+     a blank line, then **exactly the channel's hashtags** (the owner's own set, always all of them, in the description only):
+     `#inthistown #town #roblox #animation #crazy #trythatinasmalltown #dothingsyoudontwanttodo #rainbowfriends #butifyoucloseyoureyes #crazyrules #gaming`
+   - `tags`: ["in this town", "animation", "story", "cartoon", "town"] + 2–3 story words
    - `category_id`: "24" (Entertainment)
 4. Add a line per video to `stories/LOG.md` (date, name, title, YouTube id) and push.
 5. Report to the user: the 3 titles, their YouTube links, and a reminder they're private for review.
 
-## Before writing new stories, check the stats
-Use the Windsor YouTube connector (`get_data`, last 30 days: video_title, views, engaged_views, average_view_percentage,
-subscribers_gained, comments) and lean the new stories toward whatever kept people watching longest.
