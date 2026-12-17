@@ -7,10 +7,14 @@ Every run makes **3 new "In This Town" Shorts** for the Blipz YouTube channel an
 - Best Short: "something took one sock every night" — 86% average watched, most subscribers gained.
 - Formula to repeat every time:
   1. **Hook in line 1:** "In this town, ..." + one strange rule or mystery. Present tense. No explanation yet.
+     **By 0:03 show the strange thing actually happening on screen, and make line 2 raise the stakes personally**
+     (every Short so far loses 25–40% of viewers between 0:03 and 0:10 — see LESSONS.md).
   2. **Hold the answer back** until about 2/3 of the way in. Build suspense: a kid hero stays up / sneaks out / follows clues.
   3. **Twist: the scary thing is actually kind** (a misunderstood creature) — or a fair, satisfying payoff.
-  4. **Heartwarming ending**, then a **question to the viewer** (YES/NO poll or "comment your ___") — comments and shares are the channel's weakest numbers.
-  5. **35–45 seconds**, 12–13 narration lines, a new shot every 2–4 s, captions word-by-word.
+  4. **Heartwarming ending**, then a **personal question about the viewer** ("What's YOUR ___?", "Which one would you pick?") —
+     these get far more comments than YES/NO. Use the chips ending (options to pick) rather than the YES/NO poll.
+  5. **30–36 seconds**, 10–11 narration lines, a new shot every 2–3 s, captions word-by-word. Shorter Shorts keep more viewers.
+  6. Make the last line connect back to the first so the loop/replay feels natural.
 - Every Short needs a **different setting, different characters and a different creature/twist** from all earlier ones (check `stories/LOG.md`).
 - Keep it kid-friendly (younger audience): spooky-cute, never gory or truly frightening.
 
