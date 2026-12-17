@@ -1,0 +1,13 @@
+# Story log (don't repeat these)
+
+| Date | Story | Title | YouTube id |
+|---|---|---|---|
+| 2026-12-12 | Burger monster (town feeds someone every 5 years; monster wants cheeseburgers) | In this town, a monster comes every 5 years. | 52wcuIyrLKc |
+| 2026-12-13 | Sock monster (steals one sock per house; wants a matching pair) | In this town, something took one sock every night! | 9dC7dLwHS9s |
+| 2026-12-13 | Storm cloud (lightning makes people vanish; tiny scared thunder cloud borrows them) | In this town, every time lightning strikes, something happens. | UwV9mV0ZhAs |
+| 2026-12-14 | Real names (saying a real name erases you; evil mayor's book of names) | In this town, people keep disappearing… | s0lii49mFqU |
+| 2026-12-15 | Thirteenth hour (clock strikes 13, town freezes; clockmaker steals time; mayor is the monster) | Every night on the 13th chime… | 7LOC9nXnvos |
+| 2026-12-16 | Birthday month powers (Milo born at midnight Dec 31 gets ice + fire) | Your birth month determines your power! | UMV9qPEQTPY |
+| 2026-12-16 | Lighthouse goes dark for a whale made of light and her lost baby | Lighthouse and whales | GIk5jwRudAQ |
+| 2026-12-17 | Snowmen move closer; yeti builds a snow wall against the blizzard | In this town, the snowmen move closer to your house. | -UUNteo9IuU |
+| (made, not yet posted) | Ice cream truck driven by a tiny dragon who melts every scoop | In this town, nobody has ever seen the ice cream driver… | |
