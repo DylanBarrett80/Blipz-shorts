@@ -23,3 +23,20 @@
 4. **Personal "What's YOUR ___?" endings get comments** (birth month: 5 comments; yes/no and "would you" endings: 0–1). End every Short with a question about the viewer themself (their pick, their month, their choice), not YES/NO.
 5. **Cute creature reveals get the most likes** (storm cloud 20, sock monster 18). Keep the "scary thing is actually adorable" twist, and show the creature's cute face clearly.
 6. The lightning Short started above 100% (people rewatch short ones). Make the last line loop back to the first so the replay feels natural.
+
+## 2026-12-17 — "Stayed to watch" (Shorts feed: % who did NOT swipe away), from Studio screenshots
+| Short | Stayed to watch | Avg % watched |
+|---|---|---|
+| Birth month powers ("Your birth month determines your power!") | **61.6%** | ? |
+| Lighthouse & whales | 54.3% | ? |
+| Sock monster | 53.5% | 79.8% |
+| Monster every 5 years | 53.2% | 54.0% |
+| Snowmen move closer | 45.3% | ? |
+| 13th chime | 38.2% | 46.6% |
+| Lightning / storm cloud | 38.1% | 68.9% |
+
+7. **A hook about the VIEWER beats everything.** "Your birth month determines your power!" kept 61.6%, the best by far. Line 1 should pull the viewer in with "you/your" while keeping the town:
+   "In this town, your birth month picks your superpower." / "In this town, the color of your shoes decides your job."
+   The title should use the same "you/your" hook.
+8. **Lightning and 13th chime lost the most viewers at the swipe (38%)**, even though lightning kept people well once they stayed. Both open on dark, busy scenes, and their hook is about someone else ("every time lightning strikes, something..."). Open on a bright, clear first frame with one big character facing the camera, and make the first 1–2 seconds readable instantly.
+9. Overall rule: **Stayed to watch decides if the Short gets pushed; avg % watched decides if people like it.** Sock monster is the only one good at both (53.5% / 79.8%), so copy its structure, but give it a "you/your" hook.

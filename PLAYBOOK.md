@@ -7,6 +7,8 @@ Every run makes **3 new "In This Town" Shorts** for the Blipz YouTube channel an
 - Best Short: "something took one sock every night" — 86% average watched, most subscribers gained.
 - Formula to repeat every time:
   1. **Hook in line 1:** "In this town, ..." + one strange rule or mystery. Present tense. No explanation yet.
+     **Put "you/your" in line 1 and the title** (e.g. "In this town, your birth month picks your superpower.") —
+     the viewer-directed hook kept 61.6% vs 38–54% for the others. First frame bright, one big character facing camera.
      **By 0:03 show the strange thing actually happening on screen, and make line 2 raise the stakes personally**
      (every Short so far loses 25–40% of viewers between 0:03 and 0:10 — see LESSONS.md).
   2. **Hold the answer back** until about 2/3 of the way in. Build suspense: a kid hero stays up / sneaks out / follows clues.
