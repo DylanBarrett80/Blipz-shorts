@@ -10,4 +10,4 @@
 | 2026-12-16 | Birthday month powers (Milo born at midnight Dec 31 gets ice + fire) | Your birth month determines your power! | UMV9qPEQTPY |
 | 2026-12-16 | Lighthouse goes dark for a whale made of light and her lost baby | Lighthouse and whales | GIk5jwRudAQ |
 | 2026-12-17 | Snowmen move closer; yeti builds a snow wall against the blizzard | In this town, the snowmen move closer to your house. | -UUNteo9IuU |
-| (made, not yet posted) | Ice cream truck driven by a tiny dragon who melts every scoop | In this town, nobody has ever seen the ice cream driver… | |
+| 2026-12-17 | Ice cream truck driven by a tiny dragon who melts every scoop (uploaded private) | In this town, nobody has ever seen the ice cream driver… | rdH3pTMEiBo |
