@@ -40,3 +40,9 @@
    The title should use the same "you/your" hook.
 8. **Lightning and 13th chime lost the most viewers at the swipe (38%)**, even though lightning kept people well once they stayed. Both open on dark, busy scenes, and their hook is about someone else ("every time lightning strikes, something..."). Open on a bright, clear first frame with one big character facing the camera, and make the first 1–2 seconds readable instantly.
 9. Overall rule: **Stayed to watch decides if the Short gets pushed; avg % watched decides if people like it.** Sock monster is the only one good at both (53.5% / 79.8%), so copy its structure, but give it a "you/your" hook.
+
+## 2026-12-17 — Audience (last 28 days, Studio screenshots)
+- Signed-in ages: 13–17 17.9%, 18–24 5.3%, 25–34 30.8%, 35–44 31.6%, 45–54 10.9%. 55% female. US 34%, Philippines 10%.
+- Devices (watch time): mobile 43%, **TV 39% with co-view rate 1.56** (several people watching together), tablet 16%.
+- Read: lots of family TV/tablet viewing on parents' accounts — the real watchers are likely younger kids, while the age chart only shows the account owner's age.
+- So: keep stories kid-friendly (silly-spooky, never scary/violent), simple words, and **make it work on a big TV**: big readable captions, clear faces, not too much tiny detail. Parents watch too, so a small joke for grown-ups is a bonus.
