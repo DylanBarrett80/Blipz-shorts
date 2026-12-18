@@ -1,6 +1,6 @@
 # Blipz daily Shorts playbook
 
-Every run makes **3 new "In This Town" Shorts** for the Blipz YouTube channel and uploads them **private**
+Every run posts **1 "In This Town" Short** (owner's choice, Dec 17 2026 — Windsor allows 1 upload/day). If LOG.md has a video marked NOT uploaded, upload the oldest of those instead of making a new one; otherwise make **1 new Short** for the Blipz YouTube channel and uploads them **private**
 (the owner reviews and publishes them himself). Follow every step; don't skip the checks.
 
 ## What works on Blipz (from the channel's own stats, Dec 2026)
@@ -59,8 +59,8 @@ Use the Windsor YouTube connector (account 186857), `get_data`, `date_preset` "l
 - Also read `stories/LOG.md` and every story file so nothing repeats.
 
 ## Uploading (Windsor.ai YouTube connector, account id 186857)
-**Limit (Dec 2026):** the Windsor free plan allows only **1 YouTube upload per day** (resets at midnight Pacific). Extra videos are refused with "daily YouTube upload limit" — commit them, log them as NOT uploaded, and tell the owner.
-1. Commit the 3 mp4s to `videos/` and push to `main` (each well under 100 MB).
+**Limit (Dec 2026):** the Windsor free plan allows only **1 YouTube upload per day** (resets at midnight Pacific). Extra videos are refused with "daily YouTube upload limit" — so each run uploads exactly 1 video.
+1. Commit the mp4 to `videos/` and push to `main` (each well under 100 MB).
 2. Public file URL: `https://raw.githubusercontent.com/DylanBarrett80/Blipz-shorts/main/videos/<file>.mp4`
    (check it with `curl -sI` → HTTP 200 before uploading).
 3. Upload each with the Windsor `upload_video` action:
@@ -74,5 +74,5 @@ Use the Windsor YouTube connector (account 186857), `get_data`, `date_preset` "l
    - `tags`: ["in this town", "animation", "story", "cartoon", "town"] + 2–3 story words
    - `category_id`: "24" (Entertainment)
 4. Add a line per video to `stories/LOG.md` (date, name, title, YouTube id) and push.
-5. Report to the user: the 3 titles, their YouTube links, and a reminder they're private for review.
+5. Report to the user: the title, its YouTube link, and a reminder they're private for review.
 
