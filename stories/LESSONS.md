@@ -46,3 +46,23 @@
 - Devices (watch time): mobile 43%, **TV 39% with co-view rate 1.56** (several people watching together), tablet 16%.
 - Read: lots of family TV/tablet viewing on parents' accounts — the real watchers are likely younger kids, while the age chart only shows the account owner's age.
 - So: keep stories kid-friendly (silly-spooky, never scary/violent), simple words, and **make it work on a big TV**: big readable captions, clear faces, not too much tiny detail. Parents watch too, so a small joke for grown-ups is a bonus.
+
+## 2026-12-17 (evening run) — Windsor.ai YouTube data, last 30 days
+Only the 5 Shorts published Dec 12–15 have analytics so far (Dec 16–17 uploads not reported yet).
+| Short | Length | Views | Engaged | Avg dur | Avg % | Likes | Comm | Subs |
+|---|---|---|---|---|---|---|---|---|
+| Sock monster | 0:38 | 1369 | 777 | 48.0 s | **80.0%** | 18 | 3 | **7** |
+| Lightning / storm cloud | 0:27 | 1305 | 557 | 22.2 s | 69.0% | **20** | 1 | 2 |
+| Real names | 0:57 | 1340 | 760 | 35.4 s | 56.0% | 7 | 0 | 3 |
+| Monster every 5 years | 0:38 | 1194 | 648 | 23.1 s | 54.2% | 17 | 2 | 0 |
+| 13th chime | 0:47 | 961 | 411 | 27.7 s | 48.7% | 8 | 0 | 0 |
+Retention curves (audience watch ratio at seconds):
+- Sock (best): 1.52 at 0 s (lots of replays) → 1.48 at 4 s → **0.81 at 12 s** → then almost flat (0.75 at 14 s → 0.57 at 35 s). Relative retention climbs to 0.61 at the end: the ending holds people.
+- 13th chime (worst): 1.20 → 0.65 at 10 s and **never flattens** (0.23 at the end). Relative retention only 0.20 in the middle — too long and no clear question the viewer wants answered.
+- Monster every 5 years: slow slide, then a **cliff in the last 5 s (0.35 → 0.20)** — people left during the wrap-up before the question.
+
+1. **Sock's average view duration (48 s) is longer than the video (38 s)** — people rewatch it. A concrete, funny personal mystery ("my sock is gone") + a loop back to line 1 earns replays. Keep the loop.
+2. The 4–12 s drop is still the biggest leak, even on the best video. Lines 2–3 must show something funny/surprising on screen, not set-up talk.
+3. **Never end on a slow wrap-up.** Payoff + loop line, then the question immediately, chips popping in fast (the burger Short lost a third of its remaining viewers in its last 5 s).
+4. Subscribers only came from Shorts where the kid has a personal problem to solve (sock 7, names 3); the "town lore" ones got 0. Make the kid the one it's happening to.
+5. Applied today: 3 "you/your" hooks with the strange thing visible in the first frame on a bright background, a funny personal stakes line 2, 11 lines ≈ 32–35 s, a cute misunderstood creature, a last line that loops to line 1, and a personal chips question.
