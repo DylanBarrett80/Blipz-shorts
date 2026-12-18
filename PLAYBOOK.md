@@ -59,6 +59,7 @@ Use the Windsor YouTube connector (account 186857), `get_data`, `date_preset` "l
 - Also read `stories/LOG.md` and every story file so nothing repeats.
 
 ## Uploading (Windsor.ai YouTube connector, account id 186857)
+**Limit (Dec 2026):** the Windsor free plan allows only **1 YouTube upload per day** (resets at midnight Pacific). Extra videos are refused with "daily YouTube upload limit" — commit them, log them as NOT uploaded, and tell the owner.
 1. Commit the 3 mp4s to `videos/` and push to `main` (each well under 100 MB).
 2. Public file URL: `https://raw.githubusercontent.com/DylanBarrett80/Blipz-shorts/main/videos/<file>.mp4`
    (check it with `curl -sI` → HTTP 200 before uploading).
