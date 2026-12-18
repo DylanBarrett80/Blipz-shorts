@@ -11,6 +11,6 @@
 | 2026-12-16 | Lighthouse goes dark for a whale made of light and her lost baby | Lighthouse and whales | GIk5jwRudAQ |
 | 2026-12-17 | Snowmen move closer; yeti builds a snow wall against the blizzard | In this town, the snowmen move closer to your house. | -UUNteo9IuU |
 | 2026-12-17 | Ice cream truck driven by a tiny dragon who melts every scoop (uploaded private) | In this town, nobody has ever seen the ice cream driver… | rdH3pTMEiBo |
-| 2026-12-17 | Bike rides away at night; tiny ghost who never learned to ride (NOT uploaded — Windsor 1 upload/day limit; file videos/2026-12-17_bike.mp4) | In this town, your bike rides away by itself at night… | — |
-| 2026-12-17 | Crazy new hairstyle every morning; tiny porcupine who wants to be a hairdresser (NOT uploaded — Windsor limit; videos/2026-12-17_hair.mp4) | In this town, you wake up with a crazy new hairstyle… | — |
+| 2026-12-17 | Bike rides away at night; tiny ghost who never learned to ride (owner uploaded it himself on Dec 17 — do NOT upload again) | In this town, your bike rides away by itself at night… | — |
+| 2026-12-17 | Crazy new hairstyle every morning; tiny porcupine who wants to be a hairdresser (owner uploaded it himself on Dec 17 — do NOT upload again) | In this town, you wake up with a crazy new hairstyle… | — |
 | 2026-12-17 | Homework finishes itself; fuzzy purple monster who wants to go to school (NOT uploaded — Windsor limit; videos/2026-12-17_homework.mp4) | In this town, your homework finishes itself overnight… | — |
