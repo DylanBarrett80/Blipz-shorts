@@ -1,6 +1,6 @@
 # Blipz daily Shorts playbook
 
-Every run posts **1 "In This Town" Short** (owner's choice, Dec 17 2026 — Windsor allows 1 upload/day). If LOG.md has a video marked NOT uploaded, upload the oldest of those instead of making a new one; otherwise make **1 new Short** for the Blipz YouTube channel and uploads them **private**
+Every run posts **1 "In This Town" Short** (owner's choice, Dec 17 2026 — Windsor allows 1 upload/day). If LOG.md has a video marked NOT uploaded, upload the oldest of those instead of making a new one; otherwise make **1 new Short** for the Blipz YouTube channel. Upload it **private**
 (the owner reviews and publishes them himself). Follow every step; don't skip the checks.
 
 ## What works on Blipz (from the channel's own stats, Dec 2026)
