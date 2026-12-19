@@ -15,3 +15,5 @@
 | 2026-12-17 | Crazy new hairstyle every morning; tiny porcupine who wants to be a hairdresser (owner uploaded it himself on Dec 17 — do NOT upload again) | In this town, you wake up with a crazy new hairstyle… | — |
 | 2026-12-17 | Homework finishes itself; fuzzy purple monster who wants to go to school (owner uploaded it himself on Dec 18 — do NOT upload again) | In this town, your homework finishes itself overnight… | — |
 | 2026-12-18 | Something bites your pancakes every night; a tiny hungry crescent moon who needs pancakes to get round again (uploaded private) | In this town, something bites your pancakes every night… | lf4e7kVGSqA |
+| 2026-12-19 | Town-square statue moves every night; it's a lonely stone kid who wants to play ball (made on owner's request — owner posts it himself, do NOT upload; videos/2026-12-19_statue.mp4) | In this town, the statue in the square moves every night… | — |
+| 2026-12-19 | Wind steals every hat in town at noon; a shivering baby wind with no hat of her own (made on owner's request — owner posts it himself, do NOT upload; videos/2026-12-19_hats.mp4) | In this town, the wind steals your hat at noon… | — |

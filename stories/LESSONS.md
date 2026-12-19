@@ -90,3 +90,8 @@ Retention (audience watch ratio at 10% / 30% / 50% / 90% / 100% of the video):
 4. Untitled-style hooks lose: "Lighthouse and whales" (no "In this town" hook) has 0 comments and the steepest early drop. Always use the full "In this town, ... your ..." title.
 5. Sock monster is still the overall winner (79.8%, 7 subs, rewatched): concrete everyday object goes missing/bitten → kid hides and watches → cute creature reveal → loop line. Today's Short copies that structure with food instead of socks.
 Applied today (pancake): bitten pancake stack visible in frame 0 with the kid shocked; line 2 "it bit my birthday stack!" + HEY!; 11 lines, 36 s; cute tiny-moon reveal; last line loops to line 1 ("check your pancakes for one tiny bite"); toppings chips question.
+
+## 2026-12-19 — owner: "bring back the town"
+- The owner wants the TOWN back: recent Shorts (bike, hair, homework, pancake) happened mostly indoors / to one kid.
+  Keep the personal "you/your" hook and kid hero, but show the town: the square or street, houses, several townspeople
+  reacting together in the opening shot and a whole-town payoff near the end (everyone playing / everyone gets their hats back).
