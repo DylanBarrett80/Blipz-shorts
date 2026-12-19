@@ -14,4 +14,4 @@
 | 2026-12-17 | Bike rides away at night; tiny ghost who never learned to ride (owner uploaded it himself on Dec 17 — do NOT upload again) | In this town, your bike rides away by itself at night… | — |
 | 2026-12-17 | Crazy new hairstyle every morning; tiny porcupine who wants to be a hairdresser (owner uploaded it himself on Dec 17 — do NOT upload again) | In this town, you wake up with a crazy new hairstyle… | — |
 | 2026-12-17 | Homework finishes itself; fuzzy purple monster who wants to go to school (owner uploaded it himself on Dec 18 — do NOT upload again) | In this town, your homework finishes itself overnight… | — |
-| 2026-12-18 | Something bites your pancakes every night; a tiny hungry crescent moon who needs pancakes to get round again (uploaded private) | In this town, something bites your pancakes every night… | (pending) |
+| 2026-12-18 | Something bites your pancakes every night; a tiny hungry crescent moon who needs pancakes to get round again (uploaded private) | In this town, something bites your pancakes every night… | lf4e7kVGSqA |
