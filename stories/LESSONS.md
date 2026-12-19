@@ -66,3 +66,27 @@ Retention curves (audience watch ratio at seconds):
 3. **Never end on a slow wrap-up.** Payoff + loop line, then the question immediately, chips popping in fast (the burger Short lost a third of its remaining viewers in its last 5 s).
 4. Subscribers only came from Shorts where the kid has a personal problem to solve (sock 7, names 3); the "town lore" ones got 0. Make the kid the one it's happening to.
 5. Applied today: 3 "you/your" hooks with the strange thing visible in the first frame on a bright background, a funny personal stakes line 2, 11 lines ≈ 32–35 s, a cute misunderstood creature, a last line that loops to line 1, and a personal chips question.
+
+## 2026-12-18 — Windsor.ai YouTube data, last 30 days (Dec 16–17 uploads now reported)
+| Short | Length | Views | Engaged | Avg dur | Avg % | Likes | Comm | Subs |
+|---|---|---|---|---|---|---|---|---|
+| Sock monster | 0:38 | 1372 | 779 | 47.9 s | **79.8%** | 18 | 3 | **7** |
+| Lightning / storm cloud | 0:27 | 1306 | 558 | 22.2 s | 68.9% | **20** | 1 | 2 |
+| Birth month powers | 0:39 | 1243 | 700 | 29.8 s | 64.9% | 8 | **6** | 0 |
+| Real names | 0:57 | 1342 | 761 | 35.3 s | 55.9% | 7 | 0 | 3 |
+| Snowmen move closer | 0:41 | 984 | 488 | 26.8 s | 55.9% | 11 | 0 | 4 |
+| Lighthouse & whales | 0:39 | 1061 | 579 | 24.6 s | 55.7% | 13 | 0 | 1 |
+| Monster every 5 years | 0:38 | 1197 | 651 | 22.9 s | 54.0% | 17 | 2 | 0 |
+| 13th chime | 0:47 | 1162 | 502 | 26.3 s | 46.6% | 10 | 0 | 0 |
+(Truck Dec 17 and the owner's bike/hair/homework uploads have no analytics yet.)
+Retention (audience watch ratio at 10% / 30% / 50% / 90% / 100% of the video):
+- Birth month: 1.19 / 0.73 / 0.55 / 0.45 / 0.25 — **flattens from the halfway point**, relative retention climbs to 0.73.
+- Snowmen: 1.11 / 0.66 / 0.49 / 0.28 / 0.20 — keeps sliding all the way.
+- Lighthouse: 1.11 / 0.59 / 0.52 / 0.32 / 0.15 — the biggest 10–30% drop, plus a drop in the last 5%.
+
+1. **The 4–12 s leak is still the #1 problem on every new Short** (about 40% of the viewers leave between 10% and 30% of the runtime). Line 1 must SHOW the strange thing at frame 0, and line 2 must be a personal, emotional jolt (something of MINE got hit), not more set-up.
+2. **Birth month is now #3 for avg % watched (64.9%) and #1 for comments (6)**: a personal "you/your" hook + a payoff about the viewer's own choice holds the second half and gets people commenting. Keep ending on a "What's YOUR ___?" chips question.
+3. "You/your" in the title alone isn't enough: Snowmen ("...closer to your house") kept sliding to 0.20. The kid's mystery must keep raising a new small question every scene.
+4. Untitled-style hooks lose: "Lighthouse and whales" (no "In this town" hook) has 0 comments and the steepest early drop. Always use the full "In this town, ... your ..." title.
+5. Sock monster is still the overall winner (79.8%, 7 subs, rewatched): concrete everyday object goes missing/bitten → kid hides and watches → cute creature reveal → loop line. Today's Short copies that structure with food instead of socks.
+Applied today (pancake): bitten pancake stack visible in frame 0 with the kid shocked; line 2 "it bit my birthday stack!" + HEY!; 11 lines, 36 s; cute tiny-moon reveal; last line loops to line 1 ("check your pancakes for one tiny bite"); toppings chips question.
