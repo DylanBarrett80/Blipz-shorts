@@ -95,3 +95,27 @@ Applied today (pancake): bitten pancake stack visible in frame 0 with the kid sh
 - The owner wants the TOWN back: recent Shorts (bike, hair, homework, pancake) happened mostly indoors / to one kid.
   Keep the personal "you/your" hook and kid hero, but show the town: the square or street, houses, several townspeople
   reacting together in the opening shot and a whole-town payoff near the end (everyone playing / everyone gets their hats back).
+
+## 2026-12-19 (evening run) — Windsor.ai YouTube data, last 30 days (bike + hair now reported)
+| Short | Length | Views | Engaged | Avg dur | Avg % | Likes | Comm | Subs |
+|---|---|---|---|---|---|---|---|---|
+| Crazy hairstyle (porcupine) | 0:37 | 976 | 519 | **78.2 s** | **145.4%** | 9 | 0 | 0 |
+| Sock monster | 0:38 | 1373 | 780 | 47.8 s | 79.7% | 18 | 3 | **7** |
+| Lightning / storm cloud | 0:27 | 1306 | 558 | 22.2 s | 68.9% | **20** | 1 | 2 |
+| Birth month powers | 0:39 | 1252 | 705 | 29.7 s | 64.8% | 8 | **6** | 0 |
+| Bike rides away (ghost) | 0:37 | 1002 | 573 | 28.0 s | 63.1% | 11 | 0 | 0 |
+| Snowmen move closer | 0:41 | 1354 | 679 | 26.7 s | 56.1% | 15 | 0 | 4 |
+| Real names | 0:57 | 1342 | 761 | 35.3 s | 55.9% | 7 | 0 | 3 |
+| Lighthouse & whales | 0:39 | 1306 | 726 | 24.4 s | 55.3% | 16 | 0 | 1 |
+| Monster every 5 years | 0:38 | 1199 | 652 | 22.9 s | 54.1% | 17 | 2 | 0 |
+| 13th chime | 0:47 | 1164 | 503 | 26.2 s | 46.6% | 10 | 0 | 0 |
+(Truck and pancake are still private; statue/hats/homework have no data yet.)
+Retention (audience watch ratio at 1% / 10% / 30% / 50% / 90% / 100%):
+- Hair (best): 2.07 / 1.94 / 1.49 / 1.43 / 1.27 / 1.15 — **people watch it 2× over and the curve never drops below 1.1**; relative retention climbs to 0.85 at the end.
+- Bike: 1.29 / 1.24 / 0.68 / 0.54 / 0.40 / **0.15** — the usual 10–30% leak plus a cliff in the last 10%.
+
+1. **A visual gag that keeps changing gets rewatched.** Hair (a new silly hairstyle on every shot) is now the record holder at 145% — people replay it to see every look. Build each Short around a funny thing that shows a NEW silly version in many shots.
+2. Hair and bike are both 37 s with the same structure, but hair kept 2× the viewers: what you SEE matters more than the plot. Bike's "invisible ghost" mostly showed an empty bike; hair showed a crazy look on screen every few seconds.
+3. Bike still lost viewers in the last 10%: keep the ending scene busy (whole town, everybody cheering) and the chips popping fast.
+4. Hair has 0 comments despite the replays — the question needs options kids instantly want to pick; keep the chips concrete and fun.
+Applied today (dogs): every dog in town comes home in a crazy outfit (cape, pirate hat, shades, crown, bow tie, pink tutu) — outfits are on screen in frame 0 and keep changing on the barn runway; "your dog" hook; line 2 personal ("my dog came home in a pink tutu!"); cute tiny raccoon tailor twist; whole-town fashion show on Main Street; loop line back to the tutu; outfit chips question.
