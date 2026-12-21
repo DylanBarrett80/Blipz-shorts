@@ -119,3 +119,26 @@ Retention (audience watch ratio at 1% / 10% / 30% / 50% / 90% / 100%):
 3. Bike still lost viewers in the last 10%: keep the ending scene busy (whole town, everybody cheering) and the chips popping fast.
 4. Hair has 0 comments despite the replays — the question needs options kids instantly want to pick; keep the chips concrete and fun.
 Applied today (dogs): every dog in town comes home in a crazy outfit (cape, pirate hat, shades, crown, bow tie, pink tutu) — outfits are on screen in frame 0 and keep changing on the barn runway; "your dog" hook; line 2 personal ("my dog came home in a pink tutu!"); cute tiny raccoon tailor twist; whole-town fashion show on Main Street; loop line back to the tutu; outfit chips question.
+
+## 2026-12-20 — Windsor.ai YouTube data, last 30 days (pancake + homework now reported)
+| Short | Length | Views | Engaged | Avg dur | Avg % | Likes | Comm | Subs | Shares |
+|---|---|---|---|---|---|---|---|---|---|
+| Crazy hairstyle (porcupine) | 0:37 | 1258 | 679 | **67.6 s** | **129.3%** | 10 | 0 | 2 | 0 |
+| Sock monster | 0:38 | 1373 | 780 | 47.8 s | 79.7% | 18 | 3 | **7** | 0 |
+| Lightning / storm cloud | 0:27 | 1306 | 558 | 22.2 s | 68.9% | 20 | 1 | 2 | 0 |
+| Birth month powers | 0:39 | 1254 | 706 | 29.7 s | 64.8% | 8 | **6** | 0 | 0 |
+| Bike rides away (ghost) | 0:37 | 1034 | 591 | 27.8 s | 63.1% | 11 | 0 | 0 | 0 |
+| Homework (purple monster) | 0:36 | 921 | 545 | 23.2 s | 58.5% | 7 | 0 | 0 | 0 |
+| Pancake (tiny moon) | 0:36 | 1003 | 592 | 24.1 s | 58.1% | **22** | 0 | 3 | 1 |
+| Snowmen / Real names / Lighthouse / Monster / 13th chime | | | | | 56.1 / 55.9 / 55.3 / 54.1 / 46.6% | | | | |
+Retention (audience watch ratio at 10% / 20% / 30% / 50% / 90% / 95% / 100%):
+- Hair (best): 1.78 / 1.46 / 1.32 / 1.26 / 1.11 / 1.08 / 0.99 — still never really drops; relative retention climbs 0.53 → 0.85.
+- Pancake: 1.06 / 0.74 / 0.62 / 0.56 / 0.36 / 0.28 / 0.22 — loses 40% between 10% and 30% (the "so I hid under the table" + "window glowed" lines), relative retention only 0.18 there.
+- Homework (worst new): 1.10 / 0.93 / 0.66 / 0.49 / 0.35 / 0.26 / 0.17 — same leak at 20–30% (the "hid in the closet" line), and a cliff in the last 10%.
+
+1. **The "So tonight, I hid…" line is where people leave.** On pancake and homework the drop lands exactly on line 3 (a waiting/hiding line with nothing new on screen). Hair didn't drop there because a NEW silly look was still on screen. Fix: lines 2–3 must keep showing new versions of the gag (more crazy things in the town) before the kid hides, and the hiding shot itself must show something funny.
+2. **Hair's "new silly look every shot" is still the formula that gets rewatched (129%, 2× pancake's 58%).** Build the Short around a visual gag that changes on screen many times — in the town, on lots of houses/people.
+3. **Cute creature reveals win likes:** pancake's tiny moon got 22 likes (record) and 3 subs + 1 share. Keep a clear, close-up cute creature face at the reveal.
+4. **Comments: 0 on every Short since birth month (6).** Toppings / subject / hairstyle questions got none. Birth month worked because the whole premise was about the viewer's own thing. Make the gag about something every viewer HAS (their house, their color) and ask them to say theirs.
+5. **The last 5–10% still drops (0.36 → 0.22, 0.35 → 0.17).** Keep the final question line short, pop the chips in immediately with the line, and keep the last scene busy and bright.
+Applied today (paint): every house in town wakes up a crazy new color/pattern — polka dots, zebra stripes, rainbow, checkers, hearts — on screen from frame 0 and changing in lines 1–3; the hiding shot shows a house changing; cute tiny gray chameleon painter (close-up face); whole-town rainbow payoff; "What color would YOU paint your house?" with color chips that pop in instantly.
