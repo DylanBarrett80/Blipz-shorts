@@ -142,3 +142,10 @@ Retention (audience watch ratio at 10% / 20% / 30% / 50% / 90% / 95% / 100%):
 4. **Comments: 0 on every Short since birth month (6).** Toppings / subject / hairstyle questions got none. Birth month worked because the whole premise was about the viewer's own thing. Make the gag about something every viewer HAS (their house, their color) and ask them to say theirs.
 5. **The last 5–10% still drops (0.36 → 0.22, 0.35 → 0.17).** Keep the final question line short, pop the chips in immediately with the line, and keep the last scene busy and bright.
 Applied today (paint): every house in town wakes up a crazy new color/pattern — polka dots, zebra stripes, rainbow, checkers, hearts — on screen from frame 0 and changing in lines 1–3; the hiding shot shows a house changing; cute tiny gray chameleon painter (close-up face); whole-town rainbow payoff; "What color would YOU paint your house?" with color chips that pop in instantly.
+
+## 2026-12-21 — optimizing two Shorts (xtree, shadow) from all stats so far
+- Combined the best signals: hair's changing visual gag (129% watched) + sock's personal mystery (most subs) + pancake's cute
+  close-up creature (most likes) + birth month's "about YOUR own thing" (most comments) + the town crowd the owner asked for.
+- No "So tonight, I hid…" line: lines 2–3 now show NEW versions of the gag instead (tacos → spaghetti → socks; mom's giraffe → dad's T-rex → my tiny duck).
+- Seasonal hook: Christmas tree Short posted the week of Christmas.
+- 10 lines / ~35 s, final question line short with chips popping at once, last scene busy.
