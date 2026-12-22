@@ -149,3 +149,31 @@ Applied today (paint): every house in town wakes up a crazy new color/pattern �
 - No "So tonight, I hid…" line: lines 2–3 now show NEW versions of the gag instead (tacos → spaghetti → socks; mom's giraffe → dad's T-rex → my tiny duck).
 - Seasonal hook: Christmas tree Short posted the week of Christmas.
 - 10 lines / ~35 s, final question line short with chips popping at once, last scene busy.
+
+## 2026-12-21 (evening run) — Windsor.ai YouTube data, last 30 days (statue, hats, dogs now reported)
+| Short | Length | Views | Engaged | Avg dur | Avg % | Likes | Comm | Subs |
+|---|---|---|---|---|---|---|---|---|
+| Crazy hairstyle (porcupine) | 0:37 | 1260 | 681 | 67.4 s | **128.9%** | 10 | 0 | 2 |
+| Statue moves (stone kid) | 0:36 | 1029 | 586 | 33.9 s | **80.3%** | 11 | 0 | 1 |
+| Sock monster | 0:38 | 1373 | 780 | 47.8 s | 79.7% | 18 | 3 | **7** |
+| Lightning / storm cloud | 0:27 | 1306 | 558 | 22.2 s | 68.9% | 20 | 1 | 2 |
+| Birth month powers | 0:39 | 1269 | 712 | 29.7 s | 65.1% | 8 | **7** | 0 |
+| Homework (purple monster) | 0:36 | 1130 | 663 | 28.0 s | 64.3% | 10 | 0 | 1 |
+| Bike rides away (ghost) | 0:37 | 1218 | 702 | 27.5 s | 62.8% | 12 | 0 | 0 |
+| Pancake (tiny moon) | 0:36 | 1267 | 747 | 24.4 s | 58.8% | **24** | 0 | 3 |
+| Dogs in outfits (raccoon tailor) | 0:39 | 406 | 206 | 25.6 s | 57.7% | 7 | 0 | 0 |
+| Snowmen / Real names / Lighthouse / Monster | | | | | 56.0 / 55.9 / 55.3 / 54.1% | | | |
+| Wind steals hats (baby wind) | 0:37 | 1018 | 539 | 23.7 s | 54.0% | 8 | 0 | 2 |
+| 13th chime | 0:47 | 1164 | 503 | 26.2 s | 46.6% | 10 | 0 | 0 |
+(Paint is still private; xtree/shadow not posted yet.)
+Retention (audience watch ratio at 10% / 20% / 30% / 50% / 70% / 90% / 100%):
+- Statue (new #2): 1.30 / 1.04 / 0.90 / 0.81 / 0.67 / 0.50 / 0.36 — the smallest 10–30% drop of any Short (−0.40 vs −0.55 to −0.60 for the others).
+- Hats (worst new): 1.10 / 0.83 / 0.56 / 0.43 / 0.35 / 0.29 / 0.21 — lost half the viewers by 30% (line 3 "So I chased it all the way up the hill").
+- Dogs: 1.11 / 0.80 / 0.65 / 0.54 / 0.41 / 0.34 / 0.23 — same early leak.
+
+1. **Statue's line 2 is the best "second line" so far: "This morning, it was pointing right at MY house!"** — the strange thing turns toward the kid personally, a little spooky. That kept 0.90 at 30%. Line 2 should make the town's strange thing land on the kid's own house/head, shown on screen.
+2. **Travel / chase lines lose people** (hats "chased it up the hill", pancake/homework "hid…"). Lines 3–5 should bring the mystery TO the kid (it comes to the window, it steps down in front of me), not send the kid somewhere.
+3. **Simple, bright, readable object = winning hook.** Statue and hair both have one big clear thing on screen from frame 0; hats (invisible wind) and dogs (busy runway) are harder to read on a TV.
+4. Comments are still 0 on everything except birth month (7, still growing). Keep "What would YOU…" with chips kids instantly want (food/candy/animals).
+5. Pancake is still the likes record (24) — a big close-up cute creature face at the reveal.
+Applied today (rain): popcorn rains on the town in frame 0 with the hero big in front; line 2 "it rained popcorn right on MY head!"; line 3 shows two more silly versions (jelly beans, mayor's spaghetti) instead of a hide/chase line; the mystery comes TO the kid's window; big close-up baby-penguin reveal; whole-town snow day; loop back to popcorn; "What would YOU want it to rain?" chips. ~38 s.
