@@ -177,3 +177,12 @@ Retention (audience watch ratio at 10% / 20% / 30% / 50% / 70% / 90% / 100%):
 4. Comments are still 0 on everything except birth month (7, still growing). Keep "What would YOU…" with chips kids instantly want (food/candy/animals).
 5. Pancake is still the likes record (24) — a big close-up cute creature face at the reveal.
 Applied today (rain): popcorn rains on the town in frame 0 with the hero big in front; line 2 "it rained popcorn right on MY head!"; line 3 shows two more silly versions (jelly beans, mayor's spaghetti) instead of a hide/chase line; the mystery comes TO the kid's window; big close-up baby-penguin reveal; whole-town snow day; loop back to popcorn; "What would YOU want it to rain?" chips. ~38 s.
+
+## 2026-12-22 — no new stats (Windsor's daily YouTube API quota was used up at run time)
+- Windsor returned "daily YouTube API quota is used up" for every analytics pull, so no new numbers today; the next run should re-pull (paint/rain should be reported by then).
+- Applied the latest lessons (Dec 21 evening) without changes:
+  1. Bright, readable first frame: the hero's own house balanced on top of the BAKERY, hero big in front pointing at it, townspeople shocked.
+  2. Line 2 lands on the kid personally ("my house was on top of the bakery!") with the kid stuck in the window.
+  3. Line 3 shows two more silly versions of the gag (neighbor's house in the pond, mayor's up a tree) instead of a hide/chase line.
+  4. The mystery comes TO the kid (the house shakes and lifts at night); big close-up cute creature reveal (baby hermit crab with no shell).
+  5. Whole-town party payoff, loop line back to "up a tree", and a "What would YOUR dream house be?" chips question popping at once. 11 lines, 39 s (a bit over target — the voice ran long).
