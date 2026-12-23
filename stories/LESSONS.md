@@ -186,3 +186,8 @@ Applied today (rain): popcorn rains on the town in frame 0 with the hero big in 
   3. Line 3 shows two more silly versions of the gag (neighbor's house in the pond, mayor's up a tree) instead of a hide/chase line.
   4. The mystery comes TO the kid (the house shakes and lifts at night); big close-up cute creature reveal (baby hermit crab with no shell).
   5. Whole-town party payoff, loop line back to "up a tree", and a "What would YOUR dream house be?" chips question popping at once. 11 lines, 39 s (a bit over target — the voice ran long).
+
+## 2026-12-23 — owner's request: two more (gnome, snowball); Windsor quota was used up, used Dec 21 evening lessons
+- Statue-style hooks (a frozen town thing that moves, then lands on MY yard/face in line 2), three quick silly versions in line 3,
+  the mystery comes TO the kid (taps on the window / rolls up to the door), big close-up cute creature, whole-town payoff.
+- New comment bait: "What would YOU name a gnome?" (naming) and "Who would YOU hit with a snowball?" (people in their life) — check next time whether these finally beat birth month's comments.
