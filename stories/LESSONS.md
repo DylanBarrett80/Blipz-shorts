@@ -191,3 +191,28 @@ Applied today (rain): popcorn rains on the town in frame 0 with the hero big in 
 - Statue-style hooks (a frozen town thing that moves, then lands on MY yard/face in line 2), three quick silly versions in line 3,
   the mystery comes TO the kid (taps on the window / rolls up to the door), big close-up cute creature, whole-town payoff.
 - New comment bait: "What would YOU name a gnome?" (naming) and "Who would YOU hit with a snowball?" (people in their life) — check next time whether these finally beat birth month's comments.
+
+## 2026-12-23 (evening run) — Windsor.ai YouTube data, last 30 days (paint, xtree, rain, shadow now reported)
+| Short | Length | Views | Engaged | Avg dur | Avg % | Likes | Comm | Subs |
+|---|---|---|---|---|---|---|---|---|
+| Crazy hairstyle (porcupine) | 0:37 | 1268 | 685 | 67.2 s | **128.7%** | 10 | 0 | 2 |
+| Sock monster | 0:38 | 1373 | 780 | 47.8 s | 79.7% | 18 | 3 | **7** |
+| Statue moves (stone kid) | 0:36 | 1270 | 720 | 32.3 s | 77.2% | 15 | 0 | 2 |
+| **Christmas tree decorates itself (reindeer)** | 0:36 | 846 | 455 | 29.0 s | **71.3%** | 3 | 0 | 0 |
+| Lightning / storm cloud | 0:27 | 1306 | 558 | 22.2 s | 68.9% | 20 | 1 | 2 |
+| Birth month powers | 0:39 | 1274 | 715 | 29.6 s | 65.0% | 8 | **7** | 0 |
+| Homework / Bike | 0:36 / 0:37 | | | | 64.3 / 62.9% | | | |
+| House turns a new color (chameleon) | 0:39 | 1079 | 588 | 26.1 s | 59.1% | 7 | **2** | 0 |
+| Pancake / Hats / Shadow / Dogs | | | | | 59.0 / 58.6 / 58.2 / 58.1% | 24 / 9 / 11 / 19 | 0 | 3 / 2 / 2 / 0 |
+| **Rain something crazy (penguin)** | 0:38 | 709 | 397 | 22.4 s | **50.6%** | 5 | 0 | 0 |
+| 13th chime | 0:47 | 1165 | 503 | 26.2 s | 46.6% | 10 | 0 | 0 |
+Retention (audience watch ratio at 10% / 20% / 30% / 50% / 70% / 90% / 100%):
+- Xtree (best new): 1.20 / 0.95 / 0.84 / 0.68 / 0.56 / 0.45 / 0.26 — relative retention 0.45 early, climbing to 0.69 at the end.
+- Rain (worst new): 1.07 / 0.73 / 0.58 / 0.43 / 0.34 / 0.23 / 0.13 — relative retention only 0.16–0.17 from 20% to 60%.
+
+1. **A concrete, seasonal object beats a vague "something crazy".** Xtree ("your Christmas tree decorates itself") is #4 all-time at 71%; rain ("it rains something crazy on your house") is #18 at 51% with the same structure. Name the exact thing in line 1 — don't make the viewer wait to learn what the gag is.
+2. **Rain's leak is the 10–20% window (line 2–3)** — "popcorn on my head" + "jelly beans / mayor's spaghetti" didn't hold, while xtree's 3 quick named items (tacos, spaghetti, socks) did. The early gag must be instantly readable on screen with a big label, not tiny falling bits.
+3. **Ten lines is the sweet spot**: xtree (10 lines, 36 s) beat rain (11 lines, 38 s). Keep 10 lines, ≤36 s.
+4. **Paint finally got 2 comments** ("What color would YOU paint your house?") — the first since birth month. Questions about the viewer's own wish with concrete chips work; keep "What's YOUR ___?".
+5. Likes still follow cute creature close-ups (pancake 24, dogs 19); xtree's reindeer only got 3 likes — its close-up was small. Make the creature close-up fill the frame.
+Applied today (gift): Christmas week hook "your Christmas presents hop around by themselves" with presents hopping around the hero in frame 0; line 2 lands a present ON MY HEAD ("HEY!"); line 3 three labelled quick versions (roof, snowman, Grandma); midnight giggling present comes to the kid; big close-up baby elf reveal; whole-town Christmas-morning payoff with elves popping out; loop line "So if your present hops… open it gently!"; "What's YOUR dream present?" chips. 10 lines, 36 s.
