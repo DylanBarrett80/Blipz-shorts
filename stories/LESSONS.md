@@ -216,3 +216,28 @@ Retention (audience watch ratio at 10% / 20% / 30% / 50% / 70% / 90% / 100%):
 4. **Paint finally got 2 comments** ("What color would YOU paint your house?") — the first since birth month. Questions about the viewer's own wish with concrete chips work; keep "What's YOUR ___?".
 5. Likes still follow cute creature close-ups (pancake 24, dogs 19); xtree's reindeer only got 3 likes — its close-up was small. Make the creature close-up fill the frame.
 Applied today (gift): Christmas week hook "your Christmas presents hop around by themselves" with presents hopping around the hero in frame 0; line 2 lands a present ON MY HEAD ("HEY!"); line 3 three labelled quick versions (roof, snowman, Grandma); midnight giggling present comes to the kid; big close-up baby elf reveal; whole-town Christmas-morning payoff with elves popping out; loop line "So if your present hops… open it gently!"; "What's YOUR dream present?" chips. 10 lines, 36 s.
+
+## 2026-12-24 — Windsor.ai YouTube data, last 30 days (gnome, snowball, crab now reported; gift not yet)
+| Short | Length | Views | Engaged | Avg dur | Avg % | Likes | Comm | Subs |
+|---|---|---|---|---|---|---|---|---|
+| Crazy hairstyle (porcupine) | 0:37 | 1268 | 685 | 67.2 s | **128.7%** | 10 | 0 | 2 |
+| **Snowball comes flying back (snow fox)** | **0:32** | 535 | 294 | 42.7 s | **116.5%** | 3 | 0 | 2 |
+| Sock monster | 0:38 | 1373 | 780 | 47.8 s | 79.7% | 18 | 3 | **7** |
+| Statue moves (stone kid) | 0:36 | 1270 | 720 | 32.3 s | 77.2% | 15 | 0 | 2 |
+| Rain something crazy (penguin) | 0:38 | 1268 | 716 | 31.8 s | 75.9% (was 50.6%) | 6 | 1 | 0 |
+| Christmas tree decorates itself | 0:36 | 1018 | 555 | 28.9 s | 70.1% | 7 | 0 | 2 |
+| Lightning / Birth month / Homework / Bike / Shadow | | | | | 68.9 / 65.0 / 64.2 / 62.8 / 60.4% | | 1 / **7** / 0 / 0 / 0 | |
+| Pancake / Paint / Hats / Dogs / Snowmen / Real names / Lighthouse / Monster | | | | | 59.0 / 59.0 / 58.3 / 57.7 / 56.2 / 55.9 / 55.6 / 54.1% | 24 / 7 / 10 / 20 / 15 / 7 / 16 / 17 | 0 / 2 / 0 / 0 / 0 / 0 / 0 / 2 | |
+| **House moves somewhere crazy (hermit crab)** | 0:40 | 838 | 472 | 21.5 s | **46.1%** | 8 | 0 | 0 |
+| 13th chime | 0:47 | 1165 | 503 | 26.2 s | 46.6% | 10 | 0 | 0 |
+| **Garden gnomes move (baby gnome)** | 0:35 | 280 | 143 | 18.9 s | **44.6%** | 0 | 0 | 0 |
+Retention (audience watch ratio at 10% / 20% / 30% / 50% / 70% / 90% / 100%):
+- Snowball (best new): 1.72 / 1.45 / 1.30 / 1.10 / 0.96 / 0.89 / 0.79 — barely drops at all; relative retention 0.50 → 0.79 at the end.
+- Gnome (worst): 1.09 / 0.76 / 0.47 / 0.35 / 0.24 / 0.19 / 0.08 — lost more than half between 10% and 30%.
+- Crab: 1.05 / 0.69 / 0.49 / 0.38 / 0.32 / 0.20 / 0.08 — same 10–30% collapse, relative retention only 0.20–0.24.
+
+1. **Shortest + nonstop slapstick wins.** Snowball (9 lines, 32 s) is #2 all-time at 116% — every line has something physically happening TO someone (hit in the face, hat knocked off, giant ball rolls up). Go 9 lines, ~31–32 s.
+2. **"That night / Then tonight…" turns still kill retention.** Gnome ("That night, something tapped on my window") and crab ("Then tonight, my whole house started to shake") both collapse at 20–30%, right on that line. Snowball had no night/waiting turn: the creature arrives through the action itself, in the same daylight scene.
+3. **Early numbers move a lot.** Rain went from 50.6% to 75.9% in one day as more data came in — don't overreact to a Short in its first 24 h (gnome only has 280 views).
+4. Comments are still rare (rain 1, paint 2, birth month 7). Keep "What's YOUR favorite ___?" with concrete chips kids already have an answer to.
+Applied today (cookie, Christmas Eve): "your Christmas cookies run away" with gingerbread cookies running across the street in frame 0; line 2 one leaps out of MY hand ("HEY!") on the word "jumped"; line 3 three labelled quick versions (Grandma, Mayor, Santa's plate); no night/hiding line — the cookies march back in daylight pulling a sled; big close-up tiny mouse in a Santa hat; whole-town cookie party; loop line "if your cookie runs away… save a crumb for him"; "What's YOUR favorite Christmas cookie?" chips. 9 lines, 31.3 s.
