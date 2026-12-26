@@ -241,3 +241,27 @@ Retention (audience watch ratio at 10% / 20% / 30% / 50% / 70% / 90% / 100%):
 3. **Early numbers move a lot.** Rain went from 50.6% to 75.9% in one day as more data came in — don't overreact to a Short in its first 24 h (gnome only has 280 views).
 4. Comments are still rare (rain 1, paint 2, birth month 7). Keep "What's YOUR favorite ___?" with concrete chips kids already have an answer to.
 Applied today (cookie, Christmas Eve): "your Christmas cookies run away" with gingerbread cookies running across the street in frame 0; line 2 one leaps out of MY hand ("HEY!") on the word "jumped"; line 3 three labelled quick versions (Grandma, Mayor, Santa's plate); no night/hiding line — the cookies march back in daylight pulling a sled; big close-up tiny mouse in a Santa hat; whole-town cookie party; loop line "if your cookie runs away… save a crumb for him"; "What's YOUR favorite Christmas cookie?" chips. 9 lines, 31.3 s.
+
+## 2026-12-25 — Windsor.ai YouTube data, last 30 days (gift now reported, 1 day of data; cookie not yet)
+| Short | Length | Views | Engaged | Avg dur | Avg % | Likes | Comm | Subs |
+|---|---|---|---|---|---|---|---|---|
+| Crazy hairstyle (porcupine) | 0:37 | 1268 | 685 | 67.2 s | **128.7%** | 10 | 0 | 2 |
+| **Garden gnomes move (baby gnome)** | 0:35 | 799 | 367 | 53.6 s | **115.6%** (was 44.6%) | 5 | 0 | 0 |
+| Snowball comes flying back (snow fox) | 0:32 | 1061 | 578 | 31.8 s | 86.8% (was 116.5%) | 9 | 0 | 2 |
+| Sock monster | 0:38 | 1373 | 780 | 47.8 s | 79.7% | 18 | 3 | **7** |
+| Statue / Rain / Xtree / Lightning / Birth month | | | | | 77.2 / 75.8 / 70.2 / 68.9 / 65.0% | 15 / 6 / 7 / 20 / 8 | 0 / 1 / 0 / 1 / **7** | |
+| Homework / Bike / Shadow / Paint / Pancake / Hats / Dogs | | | | | 64.2 / 62.8 / 60.4 / 59.1 / 59.0 / 58.3 / 57.8% | | 0 / 0 / 0 / 2 / 0 / 0 / 0 | |
+| Snowmen / Real names / Lighthouse / Monster | | | | | 56.2 / 55.9 / 55.6 / 54.7% | | | |
+| **Christmas presents hop (baby elf)** | 0:37 | 549 | 269 | 22.5 s | **48.9%** (day 1) | 6 | 0 | 1 |
+| 13th chime / House moves (crab) | 0:47 / 0:40 | | | | 46.6 / 46.2% | | | |
+Retention (audience watch ratio at 10% / 20% / 30% / 50% / 70% / 90% / 100%):
+- Gnome (now #2): 1.84 / 1.45 / 1.18 / 1.08 / 0.98 / 0.93 / 0.58 — almost flat after 30%, heavily rewatched.
+- Snowball: 1.43 / 1.17 / 1.01 / 0.79 / 0.66 / 0.58 / 0.50 — still the best ending (relative retention 0.78 at the end).
+- Gift (day 1): 1.13 / 0.78 / 0.54 / 0.40 / 0.28 / 0.22 / 0.09 — the usual 10–30% leak and a cliff in the last 10%.
+
+1. **Day-1 numbers are not reliable.** Gnome went 44.6% → 115.6% and snowball 116.5% → 86.8% in two days. The Dec 24 lesson "night/waiting turns kill retention" was based on gnome's first 280 views and no longer holds for gnome. Judge a Short only after ~3 days; recheck gift and cookie next run.
+2. **The top 3 (hair 129%, gnome 116%, snowball 87%) share one thing:** a familiar object doing the same silly thing over and over, to many people or places, shown on screen every few seconds, in 32–37 s. That repeated visual gag is what gets rewatched. Plot details matter less.
+3. **Shorter is still safer.** Snowball (32 s) holds 0.50 at the very end; every 37–40 s Short ends at 0.08–0.26. Keep 9 lines and aim for about 30 s.
+4. **Comments are still almost all from "What would YOU want/pick" questions** (birth month 7, paint 2, rain 1). "Who would you hit" (snowball), naming (gnome) and "dream present" all got 0. Ask about something every kid already has an answer for, with concrete chips.
+5. Sock is still the only Short that gains real subscribers (7). The newer ones get 0–2 each.
+Applied today (sled, Christmas Day / start of winter break): "your sled slides UP the hill" with sleds of kids zooming up the hill behind the hero in frame 0. Line 2: MY sled zooms up with me on it ("WHOA!"). Line 3: three labelled quick versions (Mayor, Mailman, Grandma), so the gag repeats on screen in every shot of the first 10 s. No night/hiding turn: ropes lead to a wobbling snow pile at the top ("TUG! TUG!"). Big close-up of a tiny polar bear cub, then the whole town sleds down with him. Loop line "So if your sled slides uphill… hold on tight!" while the hero zooms up again. Question: "What's YOUR favorite snow day thing?" with chips. 9 lines, 29.7 s.
