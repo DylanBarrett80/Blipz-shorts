@@ -265,3 +265,14 @@ Retention (audience watch ratio at 10% / 20% / 30% / 50% / 70% / 90% / 100%):
 4. **Comments are still almost all from "What would YOU want/pick" questions** (birth month 7, paint 2, rain 1). "Who would you hit" (snowball), naming (gnome) and "dream present" all got 0. Ask about something every kid already has an answer for, with concrete chips.
 5. Sock is still the only Short that gains real subscribers (7). The newer ones get 0–2 each.
 Applied today (sled, Christmas Day / start of winter break): "your sled slides UP the hill" with sleds of kids zooming up the hill behind the hero in frame 0. Line 2: MY sled zooms up with me on it ("WHOA!"). Line 3: three labelled quick versions (Mayor, Mailman, Grandma), so the gag repeats on screen in every shot of the first 10 s. No night/hiding turn: ropes lead to a wobbling snow pile at the top ("TUG! TUG!"). Big close-up of a tiny polar bear cub, then the whole town sleds down with him. Loop line "So if your sled slides uphill… hold on tight!" while the hero zooms up again. Question: "What's YOUR favorite snow day thing?" with chips. 9 lines, 29.7 s.
+
+## 2026-12-26 — no new stats (Windsor's daily YouTube API quota was used up at run time, 5:40 pm Pacific)
+- Windsor returned "daily YouTube API quota is used up" for the analytics pull, so no new numbers today. Next run should re-pull:
+  gift and cookie now have 2–3 days of data, and sled its first day — check whether the 9-line, ~30 s format keeps its end-of-video retention.
+- Applied the Dec 25 lessons without changes:
+  1. Familiar winter object doing one silly thing over and over, on screen every few seconds: snow angels peel off the snow and fly away
+     (three already flying in frame 0, one peeling up next to the hero).
+  2. Line 2 lands on the hero personally ("mine jumped up and flew off!" — "HEY!"); line 3 three labelled quick versions (Mayor, Grandma, MY DOG — the dog's angel has floppy ears).
+  3. No night/waiting turn: the angels gather in the park in daylight around a glow; big close-up baby-star reveal (star scaled up to fill more of the frame for likes).
+  4. Whole-town payoff (everyone makes snow angels that lift her home), loop line back to "your snow angel flies away".
+  5. Question about the viewer's own wish with concrete chips: "What would YOU wish for on a star?" (puppy, snow day, superpowers, pizza party, dragon, fly). 9 lines, 30.4 s.
