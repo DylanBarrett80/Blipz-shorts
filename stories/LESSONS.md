@@ -298,4 +298,4 @@ Its points, mapped to Blipz (now also in PLAYBOOK.md "Owner's tutorial rules"):
 5. **Fixing the wrong thing** → judge by two numbers: stay (engaged_views ÷ views, our stand-in for "stayed to watch") → first picture;
    avg % watched → slow parts; both fine but low views → bigger topic. Change one thing per Short and note which.
 - Check against the boots Short (Dec 27): familiar topic ✔, new thing every shot ✔, simple title ✔, but the reveal came at ~45% and frame 0 had the hero
-  pointing rather than being dragged. Next Short's ONE change to test: later reveal (line 6) + hero-in-the-gag frame 0.
+  pointing rather than being dragged. Next Short's changes: hero-in-the-gag frame 0 (read it on the stay number) and later reveal on line 6 (read it on avg % watched) — each shows up in a different number, so both can be judged.
