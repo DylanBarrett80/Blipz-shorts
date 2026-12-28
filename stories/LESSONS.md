@@ -276,3 +276,13 @@ Applied today (sled, Christmas Day / start of winter break): "your sled slides U
   3. No night/waiting turn: the angels gather in the park in daylight around a glow; big close-up baby-star reveal (star scaled up to fill more of the frame for likes).
   4. Whole-town payoff (everyone makes snow angels that lift her home), loop line back to "your snow angel flies away".
   5. Question about the viewer's own wish with concrete chips: "What would YOU wish for on a star?" (puppy, snow day, superpowers, pizza party, dragon, fly). 9 lines, 30.4 s.
+
+## 2026-12-27 — no new stats (Windsor's daily YouTube API quota was used up at run time, ~12:40 pm Pacific)
+- Windsor returned "daily YouTube API quota is used up" again (third time in a week, Dec 22, 26, 27). Next run should re-pull first thing:
+  gift, cookie and sled now have 3+ days of data, angel 1–2 days — check whether the 9-line, ~30 s format keeps its end retention.
+- Applied the Dec 25 lessons without changes:
+  1. Familiar winter object doing one silly thing over and over, on screen from frame 0: empty boots marching across the street (big red pair right next to the hero).
+  2. Line 2 lands on the hero personally and physically ("mine walked off with ME still in them!" — he's dragged across the frame, "HEY!"); line 3 three labelled quick versions (Mayor, Grandma, Mailman each get walked off).
+  3. No night/waiting turn: the boots march to the frozen pond in daylight; big close-up baby-octopus reveal popping from the ice hole (fills most of the frame for likes).
+  4. Funny count gag for kids ("eight cold feet") and a counting payoff (1 → 8 BOOTS!) with the whole town cheering; loop line back to "your boots walk away".
+  5. Question about the viewer's own pick with concrete chips: "What color would YOUR boots be?" (paint's color question got comments). 9 lines, 29.4 s.
