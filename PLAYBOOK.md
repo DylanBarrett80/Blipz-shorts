@@ -20,6 +20,27 @@ Every run posts **1 "In This Town" Short** (owner's choice, Dec 17 2026 — Wind
 - Every Short needs a **different setting, different characters and a different creature/twist** from all earlier ones (check `stories/LOG.md`).
 - Keep it kid-friendly (younger audience): spooky-cute, never gory or truly frightening.
 
+## Owner's tutorial rules (Dec 28 2026 — from "How Shorts get views / 5 mistakes" video the owner shared; these override older rules above where they differ)
+YouTube shows a Short to a few people; if most **stop and stay** it gets pushed, if most swipe it stops. So every Short needs two things:
+1. **Frame 0 must look STRANGE, not just pretty.** One-second test: export frame 0 (`ffmpeg -ss 0 -i <mp4> -frames:v 1`) and look at it
+   for one second as a stranger would. It passes only if someone would ask "What is he doing?!" — the gag must be mid-action in that
+   single frame (e.g. a kid being dragged down the street by his own boots), big and clear, not a kid standing and pointing at it.
+   If frame 0 doesn't pass, change the picture before building.
+2. **Make people ask WHY, and hold the answer back until near the end.** Line 1 = something odd done on purpose/by itself
+   ("…walk away by themselves" → why?). Don't reveal the creature before ~65% of the runtime. 9-line shape:
+   1 hook (strange thing) · 2 it happens to ME · 3 three quick versions · 4 a clue · 5 a bigger, weirder clue (suspense, still no answer) ·
+   6 REVEAL (big cute close-up) · 7 why it did it · 8 whole-town fix + loop line · 9 question.
+3. **Something new every 2–3 s** — a new picture, a new problem or a new joke. Watch the test frames/finished video; cut any stretch
+   where nothing new happens.
+4. **Big, familiar topic.** Pick an everyday thing every kid and parent knows (boots, beds, the bath, the school bus, the fridge, toothbrushes,
+   the dinner table, the car) and show something strange about it. Small/niche topics get far fewer views even when retention is good.
+   **Keep the title simple** — anyone must get it instantly ("In this town, your bed rolls away at night…").
+5. **Fix the right thing — check two numbers, change ONE thing at a time.** Hashtags, posting time and posting more aren't the problem.
+   - **Stay number** ("stayed to watch" isn't in Windsor; use `engaged_views ÷ views` as the stand-in): low → fix the first picture.
+   - **Average % watched / average view duration**: low → cut slow parts.
+   - Both good but few views → pick a bigger, more familiar topic.
+   Each run, write in LESSONS.md which ONE thing this Short changes vs. the last one, so the next run can tell what worked.
+
 ## Look and sound (already built into the engine)
 - Flat 2D cartoon characters with outlines, blocky kid bodies, moving 3D-style camera, soft shadows, glows, color grade.
 - Same narrator every video (Kokoro voice sid 6, pitched up — engine/voice3.py). Captions: Inter Black Italic, white with
@@ -37,17 +58,20 @@ export KOKORO_DIR=/home/claude/kokoro-en-v0_19 BLIPZ_WORK=/home/claude/blipz-wor
 ## Making one Short
 1. Pick a new idea (not in `stories/LOG.md`). Write `stories/<name>_script.py` — copy the format of `stories/snow_script.py`
    (list of `(line, [E(semitones, range, end_slope, volume) per sentence])`). End on a question.
+   Follow the 9-line shape in "Owner's tutorial rules" (reveal no earlier than line 6).
 2. Write `stories/<name>.py` by copying the closest example (`snow.py` night/winter, `light.py` night/sea + interior,
    `truck.py` sunny day). Change: `NAME`, `HOT` words, minimum `DUR` per scene, the `build(si,t,p)` scenes (one per line),
    `ending()` (poll or chips), `TESTPTS`, and `audio()`. New props go in your story file (or `engine/props3.py`).
    Draw what the line says, at the moment it is said.
 3. Test frames first: `python3 make_video.py <name> /home/claude/out/<name>.mp4 test` and **look at the .jpg**.
    Fix anything cut off at the frame edge, hidden behind props, too dark, or empty. Repeat until every scene reads clearly.
+   Do the one-second "What is he doing?!" test on the very first test frame; redesign scene 0 until it passes.
 4. Build: `python3 make_video.py <name> /home/claude/blipz-shorts/videos/<YYYY-MM-DD>_<name>.mp4` (~10–15 min each).
 5. Check 8–12 frames spread through the finished video (ffmpeg `-ss` before `-i`) before uploading.
 
 ## Study every previous Short FIRST (every run, before writing anything)
 Use the Windsor YouTube connector (account 186857), `get_data`, `date_preset` "last_30dT" (the plan only allows 30 days):
+- Compute each video's stay number = `engaged_views ÷ views` and compare it alongside average % watched (see "Owner's tutorial rules" 5).
 - Per video: `video`, `video_title`, `published_at`, `views`, `engaged_views`, `average_view_duration`,
   `average_view_percentage`, `likes`, `comments`, `shares`, `subscribers_gained`, `video_length`.
 - For the best and worst videos, also pull audience retention (`elapsed_video_time_ratio`, `audience_watch_ratio`,

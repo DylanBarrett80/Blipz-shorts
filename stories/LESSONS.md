@@ -286,3 +286,16 @@ Applied today (sled, Christmas Day / start of winter break): "your sled slides U
   3. No night/waiting turn: the boots march to the frozen pond in daylight; big close-up baby-octopus reveal popping from the ice hole (fills most of the frame for likes).
   4. Funny count gag for kids ("eight cold feet") and a counting payoff (1 → 8 BOOTS!) with the whole town cheering; loop line back to "your boots walk away".
   5. Question about the viewer's own pick with concrete chips: "What color would YOUR boots be?" (paint's color question got comments). 9 lines, 29.4 s.
+
+## 2026-12-28 — owner shared a tutorial video ("How Shorts get views — 5 mistakes that kill them")
+Its points, mapped to Blipz (now also in PLAYBOOK.md "Owner's tutorial rules"):
+1. **Boring first picture** → frame 0 must look *strange*, passing the 1-second "What is he doing?!" test. Our recent frame 0s show the gag happening
+   but the hero mostly just stands and points; put the hero IN the gag (dragged by his boots, sled shooting uphill with him on it) in frame 0.
+2. **No question** → open on something odd that makes people ask *why*, and keep the answer until near the end. Our recent Shorts reveal the creature
+   on line 5 of 9 (~45% in) — too early. From now on: two clue lines first, reveal on line 6 (~65%).
+3. **Too slow** → something new every 2–3 s; cut any moment where nothing new happens (matches our 0:03–0:10 leak and the snowball/hair results).
+4. **Topic too small** → everyday things every family knows (boots, beds, bath, school bus, fridge) + a strange twist; simple title.
+5. **Fixing the wrong thing** → judge by two numbers: stay (engaged_views ÷ views, our stand-in for "stayed to watch") → first picture;
+   avg % watched → slow parts; both fine but low views → bigger topic. Change one thing per Short and note which.
+- Check against the boots Short (Dec 27): familiar topic ✔, new thing every shot ✔, simple title ✔, but the reveal came at ~45% and frame 0 had the hero
+  pointing rather than being dragged. Next Short's ONE change to test: later reveal (line 6) + hero-in-the-gag frame 0.
