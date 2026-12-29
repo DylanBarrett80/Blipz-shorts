@@ -299,3 +299,16 @@ Its points, mapped to Blipz (now also in PLAYBOOK.md "Owner's tutorial rules"):
    avg % watched → slow parts; both fine but low views → bigger topic. Change one thing per Short and note which.
 - Check against the boots Short (Dec 27): familiar topic ✔, new thing every shot ✔, simple title ✔, but the reveal came at ~45% and frame 0 had the hero
   pointing rather than being dragged. Next Short's changes: hero-in-the-gag frame 0 (read it on the stay number) and later reveal on line 6 (read it on avg % watched) — each shows up in a different number, so both can be judged.
+
+## 2026-12-28 (evening run) — no new stats (Windsor's daily YouTube API quota was used up at run time, ~5:40 pm Pacific)
+- Windsor returned "daily YouTube API quota is used up" for the analytics pull (4th time: Dec 22, 26, 27, 28), and the upload was also refused
+  ("daily YouTube upload capacity is used up") — the toothpaste Short is logged as NOT uploaded so the next run uploads it first.
+  The quota seems to run out by late afternoon Pacific; an earlier run time (morning Pacific) would likely avoid this.
+- Next run with data: re-pull gift, cookie, sled, angel and boots (3+ days each) before judging the 9-line ~30 s format.
+- Applied the owner's tutorial rules (Dec 28). **The changes vs. boots, to read on two different numbers:**
+  1. *Frame 0 (read on the stay number, engaged_views ÷ views):* the hero is IN the gag, mid-splat — a toothpaste tube on the ground blasts a
+     stream right into his face, plus two background squirts (snowman, neighbor) and "SPLAT!". Passes the "What is he doing?!" test.
+  2. *Later reveal (read on avg % watched):* two clue lines before the creature — dino footprints next to every splat (line 4), then the snowman
+     shakes, a green tail wiggles out and "ROAR!" (line 5). Baby T-rex revealed on line 6 at ~17.4 s of 31 s (~56%; the 9-line shape can't push it later without slowing it down).
+- Familiar topic (toothpaste/brushing teeth — every family), simple title. Kid joke on line 7: "His arms were too short to squeeze his toothpaste!"
+- Question every kid can answer instantly: "What's YOUR favorite dinosaur?" with chips (T-rex, Triceratops, Stegosaurus, Raptor, Long-neck, Flying dino). 9 lines, 31.0 s.
