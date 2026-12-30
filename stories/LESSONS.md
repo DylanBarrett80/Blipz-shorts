@@ -317,3 +317,8 @@ Its points, mapped to Blipz (now also in PLAYBOOK.md "Owner's tutorial rules"):
 - Backlog-first rule: the toothpaste Short (Dec 28) was retried, but Windsor refused it again ("daily YouTube upload capacity is used up") at ~12:40 pm Pacific.
   The capacity seems to be shared/used up well before the run time; no new video was made (playbook: upload the backlog first). Next run retries it again.
 - No analytics pull this run (backlog runs skip step 4).
+
+## 2026-12-29 — owner's request: one new Short (bubble); Windsor quota used up again, no new stats
+- Applied the Dec 28 tutorial rules: hero IN the gag in frame 0 (floating inside a bath bubble above the street, flailing),
+  familiar topic (bath time / hiccups), something new every 2–3 s, two clue lines (bubbles drift to the water tower; tower shakes, "HIC!")
+  before the reveal on line 6 (~18 s of 35 s, ~51%), whole-town payoff ("BOO!"), loop line, question every kid can answer: "How do YOU get rid of hiccups?"
