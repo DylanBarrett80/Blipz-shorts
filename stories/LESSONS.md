@@ -312,3 +312,8 @@ Its points, mapped to Blipz (now also in PLAYBOOK.md "Owner's tutorial rules"):
      shakes, a green tail wiggles out and "ROAR!" (line 5). Baby T-rex revealed on line 6 at ~17.4 s of 31 s (~56%; the 9-line shape can't push it later without slowing it down).
 - Familiar topic (toothpaste/brushing teeth — every family), simple title. Kid joke on line 7: "His arms were too short to squeeze his toothpaste!"
 - Question every kid can answer instantly: "What's YOUR favorite dinosaur?" with chips (T-rex, Triceratops, Stegosaurus, Raptor, Long-neck, Flying dino). 9 lines, 31.0 s.
+
+## 2026-12-29 — backlog run, no new video
+- Backlog-first rule: the toothpaste Short (Dec 28) was retried, but Windsor refused it again ("daily YouTube upload capacity is used up") at ~12:40 pm Pacific.
+  The capacity seems to be shared/used up well before the run time; no new video was made (playbook: upload the backlog first). Next run retries it again.
+- No analytics pull this run (backlog runs skip step 4).
