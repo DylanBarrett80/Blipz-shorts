@@ -328,3 +328,10 @@ Its points, mapped to Blipz (now also in PLAYBOOK.md "Owner's tutorial rules"):
 - Three refusals in a row at the same run time mean the shared capacity is gone before ~12:40 pm Pacific every day. The schedule needs to move earlier
   (just after midnight Pacific, when the capacity resets) or the owner should upload this one himself; otherwise the backlog never clears and no new Shorts get made.
 - No analytics pull this run (backlog runs skip step 4).
+
+## 2026-12-31 — cause of the upload refusals found
+- Correction: the run times in the Dec 29/30 notes were wrong. Windsor's action history shows every run uploads at ~01:40–01:50 UTC = **~5:40 pm Pacific**, not 12:40 pm.
+- Two different errors: "daily YouTube upload limit for this team: 1 upload a day" (Dec 18) = OUR team limit; "Windsor's daily YouTube upload capacity is used up"
+  (Dec 29–31) = Windsor's **shared** capacity across all its users, which by 5:40 pm Pacific (~18 h after the midnight-Pacific reset) was gone. Our own 1/day was unused.
+- Retrying at 12:35 am Pacific Dec 31 (35 min after reset) uploaded the toothpaste Short on the first try (WQuCybd6fbY). **Upload soon after midnight Pacific.**
+- Windsor plan is "Trial" (not paid) — if the trial ends, uploads may stop entirely.
