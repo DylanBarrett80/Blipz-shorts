@@ -350,3 +350,4 @@ Its points, mapped to Blipz (now also in PLAYBOOK.md "Owner's tutorial rules"):
   4. Kid-logic reason (too hot, pushed the food out to fit), whole-town igloo payoff, loop line back to the gag ("but he still throws the pizza!" — he tosses the hero a slice).
   5. Question every kid can answer instantly: "What's YOUR favorite snack?" with chips (Pizza, Ice cream, Popcorn, Apples, Cookies, Mac & cheese). 9 lines, 31.9 s.
 - **The ONE change vs. toothpaste/bubble:** none on purpose — keeping the format identical so the tutorial changes can be read cleanly once stats return.
+- **Schedule moved (owner's OK, Dec 31):** the daily run now fires at **12:20 am Pacific**, 20 min after Windsor's upload limit and YouTube API quota reset, so each run should get fresh stats and a free upload.
