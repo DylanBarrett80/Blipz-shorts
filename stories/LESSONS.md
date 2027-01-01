@@ -335,3 +335,18 @@ Its points, mapped to Blipz (now also in PLAYBOOK.md "Owner's tutorial rules"):
   (Dec 29–31) = Windsor's **shared** capacity across all its users, which by 5:40 pm Pacific (~18 h after the midnight-Pacific reset) was gone. Our own 1/day was unused.
 - Retrying at 12:35 am Pacific Dec 31 (35 min after reset) uploaded the toothpaste Short on the first try (WQuCybd6fbY). **Upload soon after midnight Pacific.**
 - Windsor plan is "Trial" (not paid) — if the trial ends, uploads may stop entirely.
+
+## 2026-12-31 (evening run, 5:40 pm Pacific) — no new stats (Windsor's daily YouTube API quota was used up again)
+- Windsor returned "daily YouTube API quota is used up" for the analytics pull (5th time at this run time). Our own 1 upload/day for Dec 31 Pacific was
+  already used by the toothpaste Short at 12:35 am Pacific, so the new Short is built now and the stats pull + upload are retried just after midnight Pacific.
+- Still to judge when data comes back: gift, cookie, sled, angel, boots (5+ days each), toothpaste and the Dec 28 tutorial changes
+  (hero-in-the-gag frame 0 → stay number; later reveal → avg % watched).
+- Applied the Dec 28 tutorial rules without changes (no new data to justify changing anything):
+  1. *Frame 0:* hero IN the gag — a pizza slice hitting his face while a cake, milk carton, broccoli and jelly fly out of the open fridge at him ("WHOA!").
+  2. Familiar topic every family knows (the fridge / snacks), simple title. Line 2 lands on ME ("a whole pizza" — SPLAT!/HEY!); line 3 three labelled quick
+     versions (Mayor gets a cake on his top hat, Grandma a jelly on her head, the dog a sausage).
+  3. Two clue lines before the reveal: fridges full of snow + flipper prints (line 4), the grocery-store freezer shakes and goes "ARF!" (line 5).
+     Baby walrus revealed on line 6 at ~18.2 s of 31.9 s (~57%).
+  4. Kid-logic reason (too hot, pushed the food out to fit), whole-town igloo payoff, loop line back to the gag ("but he still throws the pizza!" — he tosses the hero a slice).
+  5. Question every kid can answer instantly: "What's YOUR favorite snack?" with chips (Pizza, Ice cream, Popcorn, Apples, Cookies, Mac & cheese). 9 lines, 31.9 s.
+- **The ONE change vs. toothpaste/bubble:** none on purpose — keeping the format identical so the tutorial changes can be read cleanly once stats return.
