@@ -351,3 +351,7 @@ Its points, mapped to Blipz (now also in PLAYBOOK.md "Owner's tutorial rules"):
   5. Question every kid can answer instantly: "What's YOUR favorite snack?" with chips (Pizza, Ice cream, Popcorn, Apples, Cookies, Mac & cheese). 9 lines, 31.9 s.
 - **The ONE change vs. toothpaste/bubble:** none on purpose — keeping the format identical so the tutorial changes can be read cleanly once stats return.
 - **Schedule moved (owner's OK, Dec 31):** the daily run now fires at **12:20 am Pacific**, 20 min after Windsor's upload limit and YouTube API quota reset, so each run should get fresh stats and a free upload.
+
+## 2027-01-01 — backlog run, no new video
+- Backlog-first rule: the fridge Short (Dec 31) was uploaded private on the first try at 12:20 am Pacific (HUyWmAIwKCc) — the new early run time works.
+- No analytics pull this run (backlog runs skip step 4). Next run: pull stats first and judge gift, cookie, sled, angel, boots, toothpaste and fridge.
