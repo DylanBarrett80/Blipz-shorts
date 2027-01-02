@@ -355,3 +355,32 @@ Its points, mapped to Blipz (now also in PLAYBOOK.md "Owner's tutorial rules"):
 ## 2027-01-01 — backlog run, no new video
 - Backlog-first rule: the fridge Short (Dec 31) was uploaded private on the first try at 12:20 am Pacific (HUyWmAIwKCc) — the new early run time works.
 - No analytics pull this run (backlog runs skip step 4). Next run: pull stats first and judge gift, cookie, sled, angel, boots, toothpaste and fridge.
+
+## 2027-01-02 — Windsor.ai YouTube data, last 30 days (gift, cookie, sled, angel, boots, bubble now have data; toothpaste + fridge not reported yet — still private)
+Stay = engaged_views ÷ views (stand-in for "stayed to watch").
+| Short | Length | Views | Engaged | Stay | Avg dur | Avg % | Likes | Comm | Subs |
+|---|---|---|---|---|---|---|---|---|---|
+| Crazy hairstyle (porcupine) | 0:37 | 1268 | 685 | 0.54 | 67.2 s | **128.7%** | 10 | 0 | 2 |
+| Garden gnomes move | 0:35 | 835 | 385 | 0.46 | 52.2 s | **113.2%** | 5 | 0 | 0 |
+| **Sled slides UP the hill (polar cub)** | **0:30** | 980 | 502 | 0.51 | 29.8 s | **88.4%** | 4 | 0 | 1 |
+| Snowball comes flying back | 0:32 | 1067 | 583 | 0.55 | 31.6 s | 86.6% | 8 | 0 | 2 |
+| New Year's countdown (owner's own) | 0:37 | 750 | 422 | 0.56 | 32.7 s | 81.2% | 5 | 0 | 0 |
+| Sock monster | 0:38 | 1373 | 780 | 0.57 | 47.8 s | 79.7% | 18 | 3 | **7** |
+| Statue / Rain / Presents (gift) / Xtree | | | | 0.57 / 0.56 / 0.51 / 0.55 | | 77.2 / 75.5 / 70.4 / 70.4% | | 0 / 1 / 0 / 0 | |
+| **Boots walk away (octopus)** | 0:30 | 1009 | 556 | 0.55 | 21.5 s | 59.7% | 13 | 0 | 1 |
+| **Snow angel flies away (baby star)** | 0:31 | 1038 | 553 | 0.53 | 20.0 s | 56.9% | 7 | 0 | **3** |
+| **Cookies run away (mouse)** | 0:32 | 1019 | 544 | 0.53 | 19.7 s | 56.2% | 11 | 0 | 1 |
+| **Bath bubbles float you away (hippo)** — first with tutorial changes | 0:36 | 821 | 372 | **0.45** | 23.1 s | **53.7%** | 3 | 0 | 0 |
+| House moves (crab) / 13th chime | 0:40 / 0:47 | | | 0.57 / 0.43 | | 46.1 / 46.6% | | | |
+Retention (audience watch ratio at 10% / 20% / 30% / 50% / 70% / 90% / 100%):
+- Sled (best new): 1.46 / 1.21 / 1.02 / 0.80 / 0.68 / 0.61 / 0.45 — smallest early leak of the 9-line Shorts; relative retention ends at 0.74.
+- Bubble (worst new): 1.18 / 0.80 / 0.57 / 0.43 / 0.34 / 0.30 / 0.23 — loses 0.61 between 10% and 30% (the usual leak).
+- Angel: 1.11 / 0.94 / 0.73 / 0.49 / 0.34 / 0.26 / 0.17 — slides the whole way; relative retention only 0.30–0.38 early.
+
+1. **The first Short with the tutorial changes (bubble: hero-in-the-gag frame 0 + later reveal) did WORSE on both numbers** — lowest stay of any recent Short (0.45) and 53.7% watched. Its frame 0 (a kid inside a see-through bubble in the sky) is hard to read on a TV. Hero-in-the-gag only helps if the object is big, solid and instantly recognizable. Fridge/toothpaste will tell more once published.
+2. **Sled and snowball (87–88%) beat boots, angel and cookie (56–60%) with the same 9-line ~30 s format.** The difference: in sled/snowball the hero's whole body is moved at speed or hit (riding, flying, splat) in nearly every shot; in angel/cookie the moving thing is small and separate from people. Keep the gag physical and on the people — vehicles/rides work.
+3. **Length is settled: 30–32 s holds best** (all of the top recent Shorts are 30–35 s). Keep 9 lines, ~31 s.
+4. **Comments are still 0 on every Short since rain** (paint 2, birth month 7 the only real winners). Questions about the viewer's own favorite thing with chips haven't moved it for 3 weeks — try a question with a twist next time (e.g. "Which one would YOU race?") if the ride question also gets 0.
+5. Angel got 3 subs (most since pancake) despite 57% watched — a sweet, wish-themed payoff can win subs even when retention is average.
+Applied today (cart): familiar everyday thing (grocery store shopping carts), **sled-style ride gag** — frame 0 is the hero flailing in a shopping cart zooming across the parking lot on its own with nobody pushing ("WHOA!"), two more riders zooming behind; line 2 MY cart zooms off with me (WHOA!/HEY!); line 3 Mayor, Grandma, the dog ride past; two clue lines (carts come back full of grass; the cart corral goes BOING! BOING!); baby kangaroo reveal on line 6 at 17.3 s of 30.8 s (56%); he pushed carts because he wanted somebody to race; whole town races him and he always wins; "What's YOUR favorite thing to ride?" chips.
+- **The ONE change vs. fridge/toothpaste/bubble:** the gag is a big, solid vehicle carrying the hero at speed in every early shot (like sled) instead of objects flying at him. Read it on the stay number and avg % watched vs. bubble (0.45 / 53.7%) and sled (0.51 / 88.4%).
